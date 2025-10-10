@@ -5,10 +5,11 @@ name: product-catalog-ci
 on:
   push:
     branches:
-      - main
+      - githubcheck
   pull_request:
     branches:
-      - main
+      - githubcheck
+
 
 
 
